@@ -11,6 +11,9 @@
   <a href="https://github.com/pymc-labs/decision-hub/stargazers"><img src="https://img.shields.io/github/stars/pymc-labs/decision-hub" alt="GitHub Stars"></a>
 </p>
 
+> [!IMPORTANT]
+> **Decision Hub is retired.** The hosted service at hub.decision.ai was shut down on 2 December 2026, and this repository is archived. The `dhub` CLI can no longer reach a server. The code stays available under its license for reference.
+
 ## What is Decision Hub?
 
 Decision Hub is an **open-source registry and package manager for AI agent skills**, built by [PyMC Labs](https://www.pymc-labs.com/) with a focus on **data science, statistics, and ML workflows**. Skills are modular packages of prompts and code that any AI coding agent can use — think npm, but for agent capabilities.
